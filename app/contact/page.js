@@ -34,9 +34,9 @@ export default function Contact() {
           <div>
             <h2>Свяжитесь с нами</h2>
             <ul style={{ marginTop: '20px' }}>
-              <li style={{ marginBottom: '15px' }}>📞 +7 (999) 123-45-67</li>
-              <li style={{ marginBottom: '15px' }}>✉️ info@webcraft.ru</li>
-              <li style={{ marginBottom: '15px' }}>📍 г. Москва, ул. Примерная, 1</li>
+              <li style={{ marginBottom: '15px' }}>📞 +7 (917) 909-85-77</li>
+              <li style={{ marginBottom: '15px' }}>✉️ rezzzo91@webcraft.ru</li>
+              <li style={{ marginBottom: '15px' }}>📍 г. Уфа, ул. Ленина, 1</li>
               <li style={{ marginBottom: '15px' }}>🕐 Пн–Пт: 9:00–19:00</li>
             </ul>
           </div>
