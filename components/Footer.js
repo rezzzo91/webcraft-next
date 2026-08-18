@@ -8,7 +8,7 @@ export default function Footer() {
           <Link href="/" className="logo">
             WebCraft
           </Link>
-          <p>Веб-студия полного цикла. Создаём сайты с 2012 года.</p>
+          <p>Веб-студия полного цикла. Создаём сайты с 2022 года.</p>
           <div className="socials">
             <a href="#" aria-label="Telegram">📱</a>
             <a href="#" aria-label="VK">💬</a>
@@ -29,15 +29,15 @@ export default function Footer() {
         <div className="footer__col">
           <h4>Контакты</h4>
           <ul>
-            <li>📞 +7 (999) 123-45-67</li>
-            <li>✉️ info@webcraft.ru</li>
-            <li>📍 г. Москва, ул. Примерная, 1</li>
+            <li>📞 +7 (917) 909-85-77</li>
+            <li>✉️ rezzzo91@webcraft.ru</li>
+            <li>📍 г. Уфа, ул. Ленина, 1</li>
           </ul>
         </div>
       </div>
       <div className="footer__bottom">
         <div className="container">
-          <p>© 2025 WebCraft. Все права защищены.</p>
+          <p>© 2026 WebCraft. Все права защищены.</p>
         </div>
       </div>
     </footer>
