@@ -18,21 +18,18 @@ export default function About() {
             gap: '50px', 
             alignItems: 'center' 
           }}>
-            <div style={{ textAlign: 'center' }}>
-              <div style={{
-                width: '300px',
-                height: '300px',
-                borderRadius: '50%',
-                background: 'var(--primary)',
-                margin: '0 auto',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                fontSize: '120px',
-                color: '#fff',
-              }}>
-                👨‍💻
-              </div>
+          <img 
+  src="/images/RusDes.jpg" 
+  alt="Руслан"
+  style={{
+    width: '300px',
+    height: '300px',
+    borderRadius: '50%',
+    objectFit: 'cover',
+    margin: '0 auto',
+    display: 'block',
+  }}
+/>
               <h2 style={{ marginTop: '20px', fontSize: '28px' }}>Руслан</h2>
               <p style={{ color: 'var(--text-secondary)', fontSize: '18px' }}>
                 Основатель и веб-дизайнер
